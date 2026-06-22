@@ -1,6 +1,9 @@
 # Find What You Need in Redmine
 
-TODO: スライドの説明
+* イベント: REDMINE JAPAN vol.5で
+  * https://redmine-japan.org/
+* 補足説明の記事
+  * https://www.clear-code.com/blog/2026/6/22/find-info-in-redmine.html
 
 ## 作者向け
 
